@@ -85,4 +85,3 @@ Turning ideas into digital experiences through code, creativity and technology.
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:09090B&height=100&section=footer" alt="Footer banner" />
-```
