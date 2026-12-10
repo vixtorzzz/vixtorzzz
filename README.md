@@ -1,7 +1,7 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:0891B2&height=220&section=header&text=VICTOR%20NUNES&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=BUILDING%20DIGITAL%20EXPERIENCES&descAlignY=58&descSize=14" alt="Victor Nunes banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:0891B2&height=220&section=header&text=VICTOR%20NUNES&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&descAlignY=58&descSize=14" alt="Victor Nunes banner" />
 </div>
 
 <div align="center">
@@ -52,24 +52,6 @@ Turning ideas into digital experiences through code, creativity and technology.
 
 <br/>
 
-<!-- ═══════════════════════ GITHUB STATS ═══════════════════════ -->
-
-## `03` — GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vixtorzzz&show_icons=true&hide_border=true&bg_color=09090B&title_color=67E8F9&icon_color=818CF8&text_color=E4E4E7&rank_icon=github" alt="Victor's GitHub statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vixtorzzz&layout=compact&hide_border=true&bg_color=09090B&title_color=67E8F9&text_color=E4E4E7" alt="Most used programming languages" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=vixtorzzz&theme=transparent&hide_border=true&background=09090B&ring=818CF8&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=E4E4E7&dates=71717A" alt="GitHub contribution streak" />
-
-</div>
-
-<br/>
-
 <!-- ═══════════════════════ CONNECT ═══════════════════════ -->
 
 ## `04` — Let's Connect
@@ -97,10 +79,6 @@ Turning ideas into digital experiences through code, creativity and technology.
 <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
 
 <div align="center">
-
-<i>"Code the future. Explore beyond limits."</i>
-
-<br/><br/>
 
 <sub>Designed & built by <b>@vixtor.png</b></sub>
 
